@@ -1,0 +1,26 @@
+# Provided materials — kept local, not redistributed
+assignment/
+data/*.csv
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Run outputs
+outputs/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Office documents and LibreOffice lock files
+*.odt
+.~lock.*#
